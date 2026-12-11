@@ -1,6 +1,6 @@
 # 🚀 X AI Reply Assistant - KOPI HITAM DAO Edition
 
-**[Install X AI Replier KOPI HITAM DAO from the Chrome Web Store](https://chromewebstore.google.com/detail/x-ai-replier-kopi-hitam-dao/fhkldebfinoeainfcdpogalddihjjggf)**
+**[Install X AI Replier KOPI HITAM DAO from the Chrome Web Store](https://chromewebstore.google.com/detail/x-ai-replier-kopi-hitam-d/aikeohkcdjnfcchjlfmkogpdpakinekg)**
 
 <img width="288" height="396" alt="image" src="https://github.com/user-attachments/assets/b88acea8-4630-4112-8398-0d74d3d22e49" />
 
@@ -44,7 +44,7 @@ Setelah ekstensi terpasang, Anda harus mengaktifkan lisensi perangkat Anda terle
 
 Pasang ekstensi melalui Chrome Web Store dengan langkah berikut:
 
-1. **Buka Chrome Web Store:** Buka halaman resmi [X AI Replier KOPI HITAM DAO di Chrome Web Store](https://chromewebstore.google.com/detail/x-ai-replier-kopi-hitam-dao/fhkldebfinoeainfcdpogalddihjjggf).
+1. **Buka Chrome Web Store:** Buka halaman resmi [X AI Replier KOPI HITAM DAO di Chrome Web Store](https://chromewebstore.google.com/detail/x-ai-replier-kopi-hitam-d/aikeohkcdjnfcchjlfmkogpdpakinekg).
 2. **Masuk ke Akun Google:** Masuk ke akun Google bila Chrome Web Store memintanya.
 3. **Tambahkan ke Chrome:** Klik **"Add to Chrome"** / **"Tambahkan ke Chrome"**.
 4. **Konfirmasi Instalasi:** Konfirmasi dengan **"Add extension"** / **"Tambahkan ekstensi"** bila dialog konfirmasi muncul.
