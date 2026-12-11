@@ -27,20 +27,6 @@ Sebelum mengaktifkan ekstensi, pastikan akun Telegram Anda telah memenuhi kriter
 
 ---
 
-## 📦 Cara Instalasi Ekstensi (Untuk Pengguna)
-
-Karena ekstensi ini didistribusikan secara mandiri untuk internal komunitas, ikuti langkah instalasi berikut:
-
-1. **Download & Ekstrak:** Unduh file `.zip` atau `.rar` diatas (Pilih salah satu), lalu ekstrak menjadi sebuah folder di komputer Anda.
-2. **Buka Halaman Ekstensi Chrome:** Buka browser Google Chrome, lalu akses ke URL `chrome://extensions/`.
-3. **Aktifkan Developer Mode:** Geser sakelar **"Developer mode"** di pojok kanan atas halaman hingga aktif.
-4. **Load Unpacked:** Klik tombol **"Load unpacked"** di pojok kiri atas, lalu pilih folder hasil ekstrak ekstensi tadi.
-5. **Pin Ekstensi:** Klik ikon puzzle di baris menu Chrome Anda, lalu klik ikon PIN pada **X AI Replier KOPI HITAM DAO** agar muncul di toolbar.
-<img width="1744" height="1035" alt="Screenshot_7" src="https://github.com/user-attachments/assets/d4075f85-f612-4c3d-ac2e-9606a32dedb9" />
-
-
----
-
 ## 🔑 Langkah Aktivasi & Verifikasi (Wajib)
 
 Setelah ekstensi terpasang, Anda harus mengaktifkan lisensi perangkat Anda terlebih dahulu:
@@ -50,3 +36,25 @@ Setelah ekstensi terpasang, Anda harus mengaktifkan lisensi perangkat Anda terle
 3. **Kirim Perintah Registrasi:** Ketik perintah berikut di ruang obrolan bot:
 ```text
    /register KODE_UUID_ANDA
+```
+
+---
+
+## 📦 Cara Instalasi Ekstensi (Untuk Pengguna)
+
+Pasang ekstensi melalui Chrome Web Store dengan langkah berikut:
+
+1. **Buka Chrome Web Store:** Buka halaman resmi [X AI Replier KOPI HITAM DAO di Chrome Web Store](https://chromewebstore.google.com/detail/x-ai-replier-kopi-hitam-dao/fhkldebfinoeainfcdpogalddihjjggf).
+2. **Masuk ke Akun Google:** Masuk ke akun Google bila Chrome Web Store memintanya.
+3. **Tambahkan ke Chrome:** Klik **"Add to Chrome"** / **"Tambahkan ke Chrome"**.
+4. **Konfirmasi Instalasi:** Konfirmasi dengan **"Add extension"** / **"Tambahkan ekstensi"** bila dialog konfirmasi muncul.
+5. **Sematkan Ekstensi:** Klik ikon puzzle di toolbar Chrome, lalu sematkan **X AI Replier KOPI HITAM DAO** agar mudah diakses.
+6. **Aktivasi & Verifikasi:** Setelah terpasang, ikuti bagian **"Langkah Aktivasi & Verifikasi (Wajib)"** di atas untuk mendaftarkan dan memverifikasi UUID Anda.
+
+### Video Tutorial
+
+Tonton video tutorial berikut untuk melihat cara menggunakan ekstensi:
+
+[![Video tutorial X AI Replier KOPI HITAM DAO](https://img.youtube.com/vi/7UC0azpsX5k/hqdefault.jpg)](https://www.youtube.com/watch?v=7UC0azpsX5k)
+
+**[Tonton video tutorial X AI Replier KOPI HITAM DAO](https://www.youtube.com/watch?v=7UC0azpsX5k)**
